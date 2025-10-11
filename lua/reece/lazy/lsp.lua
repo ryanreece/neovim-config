@@ -42,6 +42,7 @@ return {
         require("mason-lspconfig").setup({
             ensure_installed = {
                 'eslint',
+                'lemminix',
                 'lua_ls',
                 'powershell_es',
                 'pylsp',
