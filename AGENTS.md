@@ -23,8 +23,8 @@ on the requested behavior and follow the existing, small-module layout. Read
 - Defaults include four-space indentation, relative line numbers, persistent
   undo at `~/.vim/undodir`, spelling, an 80-column marker, and Tokyonight Moon
   with transparent Normal and NormalFloat backgrounds.
-- `autocmds.lua` treats `Jenkinsfile` as Groovy, sets Markdown text width to
-  79, and uses two-space indentation for Terraform.
+- `autocmds.lua` treats `Jenkinsfile` as Groovy, registers `.mdx` as Markdown,
+  sets Markdown text width to 79, and uses two-space indentation for Terraform.
 - Telescope handles file, buffer, Git-file, and live-grep search; Oil handles
   file browsing; Harpoon handles marked files; Fugitive handles Git commands.
 - `lsp.lua` configures Mason, mason-lspconfig, nvim-lspconfig, nvim-cmp,
@@ -50,6 +50,14 @@ on the requested behavior and follow the existing, small-module layout. Read
 - External tools and servers are installed outside this repository or through
   Mason. `rg` is needed for Telescope live grep, and `erb_format` is named by
   Conform for ERB files.
+
+## Commits
+
+- Commit each code change after verifying it. Use Conventional Commits:
+  `type(scope): short imperative summary` (the scope is optional).
+- Use `feat` for new behavior, `fix` for corrections, `docs` for documentation,
+  `refactor` for behavior-preserving code changes, and `chore` for maintenance.
+  Keep unrelated changes in separate commits.
 
 ## Verification
 
