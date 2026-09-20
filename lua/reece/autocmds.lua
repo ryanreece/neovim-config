@@ -1,5 +1,11 @@
 local autocmd = vim.api.nvim_create_autocmd
 
+vim.filetype.add({
+    extension = {
+        mdx = "markdown",
+    },
+})
+
 autocmd({"BufRead", "BufNewFile"}, {
     pattern = "Jenkinsfile",
     callback = function ()
